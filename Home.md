@@ -1,5 +1,5 @@
 Welcome to the publicdocs.agileviet wiki!
 
-- [Về lựa chọn phương án thiết kế (01 bước hoặc 02 bước)](https://github.com/agiletuan/publicdocs.agileviet/wiki/1.-V%E1%BB%81-l%E1%BB%B1a-ch%E1%BB%8Dn-ph%C6%B0%C6%A1ng-%C3%A1n-thi%E1%BA%BFt-k%E1%BA%BF-(01-b%C6%B0%E1%BB%9Bc-ho%E1%BA%B7c-02-b%C6%B0%E1%BB%9Bc))
+- [Về lựa chọn phương án thiết kế (01 bước hoặc 02 bước)](https://github.com/agiletuan/publicdocs.agileviet/wiki/V%E1%BB%81-l%E1%BB%B1a-ch%E1%BB%8Dn-ph%C6%B0%C6%A1ng-%C3%A1n-thi%E1%BA%BFt-k%E1%BA%BF-(01-b%C6%B0%E1%BB%9Bc-ho%E1%BA%B7c-02-b%C6%B0%E1%BB%9Bc))
 
 - [Quy định về đầu tư, mua sắm các hoạt động ứng dụng CNTT sử dụng nguồn chi thường xuyên triển khai theo Nghị định số 82 2024 NĐ‐CP](https://github.com/agiletuan/publicdocs.agileviet/wiki/Quy-%C4%91%E1%BB%8Bnh-v%E1%BB%81-%C4%91%E1%BA%A7u-t%C6%B0,-mua-s%E1%BA%AFm-c%C3%A1c-ho%E1%BA%A1t-%C4%91%E1%BB%99ng-%E1%BB%A9ng-d%E1%BB%A5ng-CNTT-s%E1%BB%AD-d%E1%BB%A5ng-ngu%E1%BB%93n-chi-th%C6%B0%E1%BB%9Dng-xuy%C3%AAn-tri%E1%BB%83n-khai-theo-Ngh%E1%BB%8B-%C4%91%E1%BB%8Bnh-s%E1%BB%91-82-2024-N%C4%90%E2%80%90CP)
